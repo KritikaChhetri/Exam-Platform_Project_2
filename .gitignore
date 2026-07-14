@@ -1,0 +1,10 @@
+.env
+.env.*
+node_modules
+dist
+dist-ssr
+*.log
+*.local
+.DS_Store
+.vscode/
+.idea/
