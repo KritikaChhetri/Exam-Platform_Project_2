@@ -150,6 +150,6 @@ CLIENT_URL=https://exam-platform-phi-coral.vercel.app
 ## Developer
 
 **Kritika Chhetri**  
-GitHub: [aniket0807](https://github.com/KritikaChhetri)  
+GitHub: [KritikaChhetri](https://github.com/KritikaChhetri)  
 
 *Built as part of internship at Codec Technologies*
